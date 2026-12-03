@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Davide Miocic">
+<title>Il Ricettario del Mondo</title>
+<link rel="icon" href="icona.png">
+<link rel="stylesheet" href="style.css">
+<script>(function(){var m="auto";try{m=localStorage.getItem("rm_tema")||"auto";}catch(e){}var d=m==="dark"||(m==="auto"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light");})();</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="#/home"><span class="logo-mark">🍳</span><span>Il Ricettario<small>del Mondo</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="#/home" data-r="home">Home</a>
+      <a href="#/ricette" data-r="ricette">Ricette</a>
+      <a href="#/alimenti" data-r="alimenti">Alimenti</a>
+      <a href="#/conservazione" data-r="conservazione">Conservazione</a>
+      <a href="#/sicurezza" data-r="sicurezza">Virus e batteri</a>
+      <a href="#/allergeni" data-r="allergeni">Allergeni</a>
+      <a href="#/traduttore" data-r="traduttore">🌐 Traduttore</a>
+      <a href="#/preferiti" data-r="preferiti" title="Preferiti">❤</a>
+      <a href="#/gestisci" data-r="gestisci">⚙ Aggiorna</a>
+    </nav>
+    <div class="search-top"><input id="q" type="search" placeholder="Cerca ricette, ingredienti, alimenti…" autocomplete="off"></div>
+    <button class="theme-btn" id="tema" title="Tema"></button>
+  </div>
+</header>
+<main id="view"></main>
+<footer>
+  <div class="wrap">
+    <div><b>Il Ricettario del Mondo</b><br>Un programma di <b>Davide Miocic</b><br>Ricette, alimenti, conservazione e sicurezza alimentare.<br><span id="ver"></span></div>
+    <div style="max-width:560px">Valori nutrizionali e tempi di conservazione sono indicativi. Le schede su virus e batteri hanno scopo informativo e non sostituiscono il parere del medico: in caso di sintomi gravi contatta il medico o il 112/118.<br>Foto caricate da Wikipedia/Wikimedia Commons e TheMealDB quando sei online.</div>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script src="data/ricette.js"></script>
+<script src="data/ricette-italia.js"></script>
+<script src="data/ricette-europa.js"></script>
+<script src="data/ricette-asia-africa.js"></script>
+<script src="data/ricette-americhe.js"></script>
+<script src="data/ricette-portali.js"></script>
+<script src="data/alimenti.js"></script>
+<script src="data/alimenti-2.js"></script>
+<script src="data/alimenti-extra.js"></script>
+<script src="data/conservazione.js"></script>
+<script src="data/conservazione-2.js"></script>
+<script src="data/patogeni.js"></script>
+<script src="data/patogeni-2.js"></script>
+<script src="data/glossario.js"></script>
+<script src="data/aggiornamenti.js" onerror="void 0"></script>
+<script src="app.js"></script>
+</body>
+</html>

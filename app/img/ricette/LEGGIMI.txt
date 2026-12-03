@@ -1,0 +1,2 @@
+Metti qui le tue foto delle ricette (es. carbonara.jpg)
+e indica nel programma il percorso img/ricette/carbonara.jpg
