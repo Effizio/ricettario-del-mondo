@@ -1,0 +1,63 @@
+IL RICETTARIO DEL MONDO - per Windows 10 / 11 e Android
+Autore: Davide Miocic
+==============================================
+
+AVVIO
+1) Estrai lo ZIP in una cartella (es. Documenti\Ricettario). Non avviarlo da dentro lo ZIP.
+2) Fai doppio clic su  "CREA Ricettario.exe.bat"  (solo la prima volta):
+   crea il programma Ricettario.exe con l'icona e un collegamento sul Desktop.
+   Se Windows mostra "PC protetto da Windows": clicca "Ulteriori informazioni" > "Esegui comunque".
+3) Da quel momento apri il programma con Ricettario.exe o con l'icona sul Desktop.
+   In alternativa, sempre funzionante: doppio clic su "Avvia Ricettario.vbs".
+
+Il programma si apre in una finestra propria (usa il motore di Microsoft Edge, gia presente in Windows).
+Funziona anche senza internet; con la connessione attiva scarica automaticamente le foto
+(da Wikipedia / TheMealDB) e le memorizza per gli avvii successivi.
+
+SEZIONI
+- Ricette: 190 ricette da 50 paesi e 7 aree del mondo, con filtri per continente, categoria, paese,
+  difficolta e tempo,
+  ingredienti da spuntare, procedimento passo passo, stampa e preferiti.
+- Alimenti: 175 schede con foto, valori nutrizionali, nutrienti principali, stagionalita (filtro "di
+  stagione ora"), come sceglierli, allergeni, rischi sanitari, conservazione e ricette collegate.
+- Conservazione: 40 schede (frigo / freezer / dispensa), "quando buttarlo", 12 regole d'oro.
+- Virus e batteri: 29 schede (virus, batteri, parassiti, muffe, tossine, funghi velenosi, prioni)
+  con alimenti a rischio, sintomi e prevenzione.
+- Allergeni: i 14 allergeni di legge; ogni ricetta mostra quelli presenti e si puo filtrare "senza".
+
+MODIFICARE E AGGIUNGERE
+- Ogni ricetta, alimento, scheda di conservazione e di sicurezza ha i pulsanti "Modifica" e "Foto".
+- "Nuovo alimento", "Nuova scheda" e "Aggiungi ricetta" per creare contenuti tuoi.
+- Editor foto: carica dal computer o da un indirizzo web, ritaglia (4:3, quadrato, 16:9, libero),
+  ruota, capovolgi, regola luminosita, contrasto e colore.
+- Le modifiche ai contenuti originali si possono sempre annullare con "Ripristina originale".
+- Il backup (Aggiorna > Importa / Esporta) include anche le tue foto.
+
+TRADUTTORE (menu "Traduttore")
+- Traduce in italiano ricette in inglese, francese, spagnolo, tedesco, portoghese, giapponese, cinese
+  e altre lingue (online, servizio gratuito MyMemory: circa 5.000 caratteri al giorno, 50.000
+  inserendo la tua email). Converte tazze, once, libbre, stick e gradi F in grammi, ml e gradi C.
+- Senza internet usa il dizionario di cucina integrato (traduzione parziale).
+- Dizionario di cucina in 5 lingue, 60 ingredienti esteri spiegati, convertitore di misure.
+- Le ricette importate da internet hanno il pulsante "Traduci in italiano".
+
+AGGIORNARE IL PROGRAMMA
+- Windows: quando esce una nuova versione compare un avviso; chiudi il programma e fai doppio clic
+  su "Aggiorna programma.bat": scarica da GitHub l'ultima versione (le tue ricette restano).
+- Android: l'app avvisa e propone di scaricare il nuovo APK dalla pagina Releases di GitHub.
+
+AGGIORNARE I CONTENUTI
+- Automatico: con internet, a ogni avvio il programma scarica le novita pubblicate online
+  (Aggiorna > Aggiornamenti). Le novita si pubblicano nel file aggiornamento.json del repository GitHub.
+- Dal programma: menu "Aggiorna" > nuova ricetta, modifica, importa/esporta file .json,
+  cerca ricette online (TheMealDB) ed esplora per paese: con "Importa tutte" aggiungi in un colpo
+  tutte le ricette online di un paese (centinaia in totale, testi in inglese modificabili).
+- A mano: i dati sono nella cartella app\data (ricette.js, ricette-italia.js, ricette-europa.js,
+  ricette-asia-africa.js, ricette-americhe.js, alimenti.js, conservazione.js,
+  patogeni.js, aggiornamenti.js). Si aprono con Blocco note: copia un blocco e modifica i campi.
+- Foto tue: mettile in app\img\ricette o app\img\alimenti e indica il percorso (es. img/ricette/pizza.jpg).
+- Backup: "Aggiorna" > "Importa / Esporta" > "Scarica backup".
+
+NOTE
+Valori nutrizionali e tempi di conservazione sono indicativi. Le schede sanitarie sono divulgative
+e non sostituiscono il medico. Emergenze: 112 / 118.

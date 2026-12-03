@@ -1,0 +1,313 @@
+{
+ "app": "Ricettario del Mondo",
+ "versione": "2026.12.03-1",
+ "data": "2026-12-03",
+ "note": "Primo aggiornamento online: 10 nuove ricette tra Italia regionale e street food dal mondo.",
+ "ricette": [
+  {
+   "id": "piadina",
+   "nome": "Piadina Romagnola",
+   "paese": "Italia",
+   "flag": "🇮🇹",
+   "cat": "Pizza e pane",
+   "diff": "Facile",
+   "tempo": 45,
+   "porz": 6,
+   "emoji": "🫓",
+   "wiki": "Piadina",
+   "en": "Piadina",
+   "desc": "Il pane azzimo della Romagna, cotto sulla teglia di terracotta o in padella e farcito con squacquerone, prosciutto crudo e rucola.",
+   "ingr": [
+    "500 g di farina 00",
+    "100 g di strutto (o 80 ml di olio)",
+    "200 ml di acqua tiepida (o metà latte)",
+    "10 g di sale",
+    "1 pizzico di bicarbonato",
+    "Squacquerone, prosciutto crudo, rucola per farcire"
+   ],
+   "passi": [
+    "Impasta farina, strutto, sale, bicarbonato e acqua fino a una pasta liscia.",
+    "Lascia riposare coperta 30 minuti.",
+    "Dividi in 6 palline e stendile a disco di 2–3 mm.",
+    "Cuoci in padella ben calda senza grassi 2 minuti per lato, bucherellando le bolle.",
+    "Farcisci ancora calda e piegala a metà."
+   ],
+   "note": ""
+  },
+  {
+   "id": "suppli",
+   "nome": "Supplì al Telefono",
+   "paese": "Italia",
+   "flag": "🇮🇹",
+   "cat": "Antipasti e insalate",
+   "diff": "Media",
+   "tempo": 90,
+   "porz": 12,
+   "emoji": "🍙",
+   "wiki": "Supplì",
+   "en": "Suppli",
+   "desc": "Lo street food di Roma: crocchette di riso al sugo con un cuore di mozzarella che fila come il filo del telefono.",
+   "ingr": [
+    "400 g di riso",
+    "700 ml di sugo di pomodoro (meglio con un po' di ragù)",
+    "50 g di Parmigiano",
+    "150 g di mozzarella ben scolata a cubetti",
+    "2 uova, pangrattato",
+    "Olio per friggere"
+   ],
+   "passi": [
+    "Cuoci il riso direttamente nel sugo aggiungendo acqua calda se serve, come un risotto.",
+    "Manteca con il Parmigiano e lascia raffreddare completamente su un vassoio.",
+    "Forma cilindri con un cubetto di mozzarella al centro.",
+    "Passa nell'uovo sbattuto e nel pangrattato.",
+    "Friggi a 175 °C finché dorati."
+   ],
+   "note": "Raffredda il riso velocemente e tienilo in frigo (vedi Bacillus cereus)."
+  },
+  {
+   "id": "pasta-patate",
+   "nome": "Pasta e Patate con la Provola",
+   "paese": "Italia",
+   "flag": "🇮🇹",
+   "cat": "Primi piatti",
+   "diff": "Facile",
+   "tempo": 45,
+   "porz": 4,
+   "emoji": "🥔",
+   "wiki": "Pasta e patate",
+   "en": "Pasta e patate",
+   "desc": "Il comfort food napoletano: pasta mista cotta insieme alle patate fino a diventare cremosa, con provola filante e crosta di Parmigiano.",
+   "ingr": [
+    "300 g di pasta mista",
+    "600 g di patate",
+    "1 cipolla, 1 carota, 1 costa di sedano",
+    "1 crosta di Parmigiano",
+    "2 pomodorini",
+    "150 g di provola affumicata",
+    "1 l di brodo caldo",
+    "Olio, sale, pepe"
+   ],
+   "passi": [
+    "Soffriggi le verdure tritate in olio, aggiungi le patate a cubetti e i pomodorini.",
+    "Copri con brodo, unisci la crosta di Parmigiano e cuoci 15 minuti.",
+    "Aggiungi la pasta e cuocila nel tegame mescolando spesso, unendo brodo poco alla volta.",
+    "Spegni, aggiungi la provola a cubetti e lascia riposare 2 minuti coperto."
+   ],
+   "note": ""
+  },
+  {
+   "id": "polenta-concia",
+   "nome": "Polenta Concia",
+   "paese": "Italia",
+   "flag": "🇮🇹",
+   "cat": "Piatti unici",
+   "diff": "Facile",
+   "tempo": 60,
+   "porz": 4,
+   "emoji": "🌽",
+   "wiki": "Polenta concia",
+   "en": "Polenta",
+   "desc": "Polenta della Valle d'Aosta e del Biellese arricchita con formaggi di montagna e burro nocciola.",
+   "ingr": [
+    "300 g di farina di mais",
+    "1,2 l di acqua",
+    "200 g di fontina",
+    "100 g di toma",
+    "80 g di burro",
+    "Sale"
+   ],
+   "passi": [
+    "Porta a bollore l'acqua salata e versa la farina a pioggia mescolando con la frusta.",
+    "Cuoci 45 minuti mescolando spesso (o secondo le istruzioni per la polenta rapida).",
+    "Negli ultimi minuti aggiungi i formaggi a cubetti finché filano.",
+    "Scalda il burro fino al color nocciola e versalo sopra la polenta nei piatti."
+   ],
+   "note": ""
+  },
+  {
+   "id": "seadas",
+   "nome": "Seadas",
+   "paese": "Italia",
+   "flag": "🇮🇹",
+   "cat": "Dolci",
+   "diff": "Media",
+   "tempo": 90,
+   "porz": 8,
+   "emoji": "🍯",
+   "wiki": "Seadas",
+   "en": "Seadas",
+   "desc": "Dolce sardo di pasta sottile ripiena di formaggio fresco al limone, fritta e ricoperta di miele amaro di corbezzolo.",
+   "ingr": [
+    "Pasta: 250 g di semola, 50 g di strutto, acqua tiepida, sale",
+    "400 g di formaggio pecorino fresco acidulo",
+    "Scorza di limone",
+    "Miele (meglio di corbezzolo)",
+    "Olio per friggere"
+   ],
+   "passi": [
+    "Impasta semola, strutto, sale e acqua e lascia riposare 30 minuti.",
+    "Fai fondere il formaggio grattugiato con un goccio d'acqua e la scorza, poi forma dischetti e lasciali raffreddare.",
+    "Stendi la pasta sottile, metti un disco di formaggio e copri con un altro strato, sigillando con una rotella.",
+    "Friggi in olio caldo finché dorate.",
+    "Servi calde con il miele."
+   ],
+   "note": ""
+  },
+  {
+   "id": "canederli",
+   "nome": "Canederli allo Speck",
+   "paese": "Italia",
+   "flag": "🇮🇹",
+   "cat": "Primi piatti",
+   "diff": "Media",
+   "tempo": 60,
+   "porz": 4,
+   "emoji": "🥟",
+   "wiki": "Canederli",
+   "en": "Knodel",
+   "desc": "Gnocchi di pane del Trentino-Alto Adige con speck ed erba cipollina, serviti in brodo o al burro fuso.",
+   "ingr": [
+    "300 g di pane raffermo a cubetti",
+    "150 g di speck a dadini",
+    "2 uova",
+    "250 ml di latte",
+    "1 cipolla",
+    "40 g di farina",
+    "Erba cipollina, prezzemolo",
+    "Brodo di carne, burro, Parmigiano"
+   ],
+   "passi": [
+    "Rosola cipolla e speck.",
+    "Bagna il pane con latte e uova sbattute, aggiungi speck, erbe e farina; lascia riposare 20 minuti.",
+    "Forma palle grandi come un mandarino con le mani umide.",
+    "Cuocile in brodo che sobbolle 15 minuti.",
+    "Servi in brodo oppure con burro fuso e Parmigiano."
+   ],
+   "note": ""
+  },
+  {
+   "id": "croissant",
+   "nome": "Croissant",
+   "paese": "Francia",
+   "flag": "🇫🇷",
+   "cat": "Dolci",
+   "diff": "Difficile",
+   "tempo": 720,
+   "porz": 12,
+   "emoji": "🥐",
+   "wiki": "Croissant",
+   "en": "Croissant",
+   "desc": "La viennoiserie francese per eccellenza: pasta sfogliata lievitata a strati di burro, fragrante fuori e alveolata dentro.",
+   "ingr": [
+    "500 g di farina forte",
+    "10 g di sale",
+    "55 g di zucchero",
+    "10 g di lievito di birra",
+    "140 ml di acqua e 140 ml di latte freddi",
+    "280 g di burro per la sfogliatura",
+    "1 uovo per spennellare"
+   ],
+   "passi": [
+    "Impasta farina, sale, zucchero, lievito, latte e acqua; riposo in frigo 1 notte.",
+    "Stendi il burro freddo a quadrato, avvolgilo nell'impasto e fai 3 pieghe a tre, con 30 minuti di frigo tra una e l'altra.",
+    "Stendi a 4 mm e taglia triangoli lunghi.",
+    "Arrotola partendo dalla base e lascia lievitare 2 ore a 26 °C.",
+    "Spennella con uovo e cuoci a 200 °C per 15–18 minuti."
+   ],
+   "note": "Il burro deve restare sempre freddo: se si scioglie gli strati non si formano."
+  },
+  {
+   "id": "gyros",
+   "nome": "Gyros Pita",
+   "paese": "Grecia",
+   "flag": "🇬🇷",
+   "cat": "Piatti unici",
+   "diff": "Facile",
+   "tempo": 50,
+   "porz": 4,
+   "emoji": "🥙",
+   "wiki": "Gyros",
+   "en": "Gyros",
+   "desc": "Lo street food di Atene: carne di maiale o pollo marinata e cotta allo spiedo, avvolta nella pita con tzatziki, pomodoro, cipolla e patatine.",
+   "ingr": [
+    "700 g di coppa di maiale o cosce di pollo a fettine",
+    "Marinata: olio, limone, aglio, origano, paprika, cumino, sale",
+    "4 pite",
+    "Tzatziki",
+    "Pomodoro, cipolla rossa",
+    "Patatine fritte"
+   ],
+   "passi": [
+    "Marina la carne almeno 2 ore.",
+    "Cuocila in padella rovente o al grill finché ben dorata e cotta, poi tagliala a striscioline.",
+    "Scalda la pita in padella con un filo d'olio.",
+    "Farcisci con carne, tzatziki, pomodoro, cipolla e patatine e arrotola nella carta."
+   ],
+   "note": ""
+  },
+  {
+   "id": "pad-kra-pao",
+   "nome": "Pad Kra Pao",
+   "paese": "Thailandia",
+   "flag": "🇹🇭",
+   "cat": "Piatti unici",
+   "diff": "Facile",
+   "tempo": 20,
+   "porz": 2,
+   "emoji": "🌿",
+   "wiki": "Phat kaphrao",
+   "en": "Pad kra pao",
+   "desc": "Il piatto quotidiano più amato in Thailandia: carne macinata saltata con basilico sacro, aglio e peperoncino, servita su riso con uovo fritto.",
+   "ingr": [
+    "300 g di macinato di pollo o maiale",
+    "4 spicchi d'aglio, 3 peperoncini thai",
+    "1 cucchiaio di salsa d'ostrica, 1 di salsa di soia, 1 di salsa di pesce, 1 cucchiaino di zucchero",
+    "Una manciata di basilico sacro (o basilico thai)",
+    "2 uova",
+    "Riso jasmine"
+   ],
+   "passi": [
+    "Pesta aglio e peperoncino e soffriggili nel wok.",
+    "Aggiungi la carne e saltala a fuoco vivo finché cotta.",
+    "Unisci salse e zucchero, poi il basilico e spegni.",
+    "Friggi le uova in olio abbondante finché i bordi sono croccanti.",
+    "Servi la carne sul riso con l'uovo sopra."
+   ],
+   "note": ""
+  },
+  {
+   "id": "tteokbokki",
+   "nome": "Tteokbokki",
+   "paese": "Corea del Sud",
+   "flag": "🇰🇷",
+   "cat": "Antipasti e insalate",
+   "diff": "Facile",
+   "tempo": 25,
+   "porz": 3,
+   "emoji": "🍢",
+   "wiki": "Tteokbokki",
+   "en": "Tteokbokki",
+   "desc": "Lo street food coreano più famoso: cilindretti gommosi di riso in una salsa rossa piccante e dolce di gochujang, con fishcake e uova sode.",
+   "ingr": [
+    "500 g di tteok (gnocchetti di riso)",
+    "500 ml di brodo o acqua",
+    "3 cucchiai di gochujang, 1 di gochugaru, 1 di zucchero, 1 di soia",
+    "2 fogli di fishcake coreano (eomuk)",
+    "2 uova sode",
+    "Cipollotto, sesamo"
+   ],
+   "passi": [
+    "Se i tteok sono duri ammollali 10 minuti in acqua tiepida.",
+    "Porta a bollore il brodo con gochujang, gochugaru, zucchero e soia.",
+    "Aggiungi tteok e fishcake a pezzi e cuoci 10 minuti mescolando finché la salsa si addensa.",
+    "Unisci le uova sode e il cipollotto.",
+    "Servi con sesamo."
+   ],
+   "note": ""
+  }
+ ],
+ "alimenti": [],
+ "conservazione": [],
+ "patogeni": [],
+ "autore": "Davide Miocic"
+}
