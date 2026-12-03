@@ -2,12 +2,14 @@
 (function(){
 "use strict";
 /* Il Ricettario del Mondo — Autore: Davide Miocic */
-const VERSIONE = "1.9";
+const VERSIONE = "2.0";
 const AUTORE = "Davide Miocic";
 const REPO = "Effizio/ricettario-del-mondo";
 const UPD_DEFAULT = "https://raw.githubusercontent.com/"+REPO+"/main/aggiornamento.json";
 const UPD_VECCHIO = "https://raw.githubusercontent.com/Effizio/ricettario-aggiornamenti/main/aggiornamento.json";
 const IS_ANDROID = !!window.AndroidApp;
+// Versione scaricata dal Play Store: gli aggiornamenti dell'app li gestisce Google Play
+const IS_PLAY = IS_ANDROID && typeof window.AndroidApp.canale === "function" && window.AndroidApp.canale() === "play";
 const KINDS = ["ricette","alimenti","conservazione","patogeni"];
 
 /* ---------------- Archivio locale ---------------- */
@@ -1056,7 +1058,7 @@ function fromMeal(m){
 function infoAgg(box){ setTimeout(()=>{ const b=$("#chkprog"); if(b) b.onclick=async()=>{ b.disabled=true; const r=await controllaProgramma(true); $("#chkres").textContent=r; b.disabled=false; }; },0);
   box.innerHTML = `<div class="panel" style="margin-bottom:18px;text-align:center"><img src="icona.png" alt="" style="width:84px;height:84px;margin:0 auto 10px;border-radius:20px"><h3 style="margin-bottom:4px">Il Ricettario del Mondo</h3>
     <p style="margin:0;font-size:17px">Programma ideato e realizzato da <b>${AUTORE}</b></p>
-    <p class="small-muted">Versione ${VERSIONE}${IS_ANDROID?` · app Android ${esc(window.AndroidApp.versione()||"")}`:" · Windows"} · © ${new Date().getFullYear()} ${AUTORE}</p>
+    <p class="small-muted">Versione ${VERSIONE}${IS_ANDROID?` · app Android ${esc(window.AndroidApp.versione()||"")}${IS_PLAY?" (Google Play)":""}`:" · Windows"} · © ${new Date().getFullYear()} ${AUTORE}</p>
     <div class="btn-row" style="justify-content:center"><button class="btn ghost sm" id="chkprog">🔄 Controlla aggiornamenti del programma</button></div><p class="small-muted" id="chkres"></p></div>
     <div class="panel"><h3>ℹ️ Come aggiornare il ricettario</h3>
   <p><b>1. Dal programma</b> — Nella scheda «Nuova ricetta» aggiungi le tue ricette (anche con foto); su ogni ricetta il pulsante ✏️ Modifica permette di correggerla. Le modifiche restano salvate sul computer.</p>
@@ -1064,7 +1066,7 @@ function infoAgg(box){ setTimeout(()=>{ const b=$("#chkprog"); if(b) b.onclick=a
   <p><b>2. Con un pacchetto di aggiornamento</b> — In «Importa / Esporta» carica un file .json ricevuto o creato da un altro PC: le ricette nuove vengono aggiunte, quelle con lo stesso codice (id) vengono aggiornate.</p>
   <p><b>3. Modificando i file dati</b> — Nella cartella <b>app\\data</b> trovi i file di testo <i>ricette.js</i>, <i>alimenti.js</i>, <i>conservazione.js</i>, <i>patogeni.js</i> e <i>aggiornamenti.js</i>. Si aprono con il Blocco note: copia un blocco esistente, cambia i campi e salva. Al successivo avvio il contenuto appare nel programma.</p>
   <p><b>4. Foto</b> — Le foto vengono cercate automaticamente su Wikipedia/TheMealDB quando sei connesso e poi memorizzate. Per usare foto tue metti i file in <b>app\\img\\ricette</b> o <b>app\\img\\alimenti</b> e indica il percorso nel campo «img» (es. <i>img/ricette/carbonara.jpg</i>).</p>
-  <p><b>5. Il programma stesso</b> — ${IS_ANDROID?"Quando esce una nuova versione dell'app compare un avviso: tocca «Scarica» e apri il file per installarla sopra quella attuale.":"Quando esce una nuova versione compare un avviso: chiudi il programma e fai doppio clic su <b>Aggiorna programma.bat</b> nella sua cartella."}</p>
+  <p><b>5. Il programma stesso</b> — ${IS_PLAY?"L'app si aggiorna dal Google Play Store, come tutte le altre app del telefono.":IS_ANDROID?"Quando esce una nuova versione dell'app compare un avviso: tocca «Scarica» e apri il file per installarla sopra quella attuale.":"Quando esce una nuova versione compare un avviso: chiudi il programma e fai doppio clic su <b>Aggiorna programma.bat</b> nella sua cartella."}</p>
   <p class="small-muted">Versione programma ${VERSIONE} · dati ${esc((window.DB.aggiornamenti||{}).versione||"")} · ${D.ricette.length} ricette, ${D.alimenti.length} alimenti, ${D.conservazione.length} schede conservazione, ${D.patogeni.length} schede sicurezza.</p></div>`;
 }
 
@@ -1077,6 +1079,7 @@ function avvisoProgramma(testo, etichetta, azione){
 }
 async function controllaProgramma(manuale){
   try{
+    if(IS_PLAY){ return manuale ? "Gli aggiornamenti dell'app arrivano da Google Play. Le nuove ricette arrivano da sole con «🔄 Aggiornamenti»." : ""; }
     if(IS_ANDROID){
       let loc=0; try{ loc=(await (await fetch("versione-apk.json",{cache:"no-store"})).json()).build||0; }catch(e){}
       const j = await getJSON("https://api.github.com/repos/"+REPO+"/releases/latest"); if(!j) return "Nessuna versione pubblicata.";

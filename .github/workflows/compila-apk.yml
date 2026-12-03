@@ -39,7 +39,7 @@ jobs:
       - name: Prepara Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
+          gradle-version: '8.13'
 
       - name: Copia il programma nell'app
         run: |
@@ -52,10 +52,12 @@ jobs:
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           BUILD_NUMBER: ${{ github.run_number }}
-        run: gradle -p android assembleRelease --no-daemon --stacktrace
+        run: gradle -p android assembleGithubRelease bundlePlayRelease --no-daemon --stacktrace
 
       - name: Rinomina
-        run: cp android/app/build/outputs/apk/release/app-release.apk "Ricettario-del-Mondo-${{ github.run_number }}.apk"
+        run: |
+          cp android/app/build/outputs/apk/github/release/app-github-release.apk "Ricettario-del-Mondo-${{ github.run_number }}.apk"
+          cp android/app/build/outputs/bundle/playRelease/app-play-release.aab "Ricettario-del-Mondo-PlayStore-${{ github.run_number }}.aab"
 
       - name: Pubblica la nuova versione
         uses: softprops/action-gh-release@v2
@@ -65,5 +67,8 @@ jobs:
           body: |
             App Android de "Il Ricettario del Mondo" di Davide Miocic.
             Scarica il file .apk dal telefono e aprilo per installarlo o aggiornare la versione precedente.
-          files: Ricettario-del-Mondo-${{ github.run_number }}.apk
+            Il file .aab serve solo per caricare l'app su Google Play Console.
+          files: |
+            Ricettario-del-Mondo-${{ github.run_number }}.apk
+            Ricettario-del-Mondo-PlayStore-${{ github.run_number }}.aab
           make_latest: true

@@ -9,14 +9,33 @@ def passwordChiave = System.getenv("KEYSTORE_PASSWORD")
 
 android {
     namespace 'it.ricettario.mondo'
-    compileSdk 34
+    compileSdk 36
 
     defaultConfig {
         applicationId 'it.ricettario.mondo'
         minSdk 24
-        targetSdk 34
+        targetSdk 36
         versionCode numeroBuild
         versionName "1." + numeroBuild
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    // Due versioni dell'app:
+    //  - github: si aggiorna da sola dalle Releases di GitHub (APK)
+    //  - play:   per Google Play Store (AAB), gli aggiornamenti li fa il Play Store
+    flavorDimensions = ['canale']
+    productFlavors {
+        github {
+            dimension 'canale'
+            buildConfigField 'String', 'CANALE', '"github"'
+        }
+        play {
+            dimension 'canale'
+            buildConfigField 'String', 'CANALE', '"play"'
+        }
     }
 
     signingConfigs {

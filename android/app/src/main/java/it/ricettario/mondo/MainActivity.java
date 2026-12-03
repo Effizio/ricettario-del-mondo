@@ -16,6 +16,8 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Environment;
 import android.provider.MediaStore;
+import android.view.View;
+import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
@@ -24,6 +26,7 @@ import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
 import android.widget.Toast;
 
 import androidx.webkit.WebViewAssetLoader;
@@ -46,7 +49,21 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle stato) {
         super.onCreate(stato);
         web = new WebView(this);
-        setContentView(web);
+        // Da Android 15 l'app occupa tutto lo schermo (edge-to-edge):
+        // il contenitore lascia libero lo spazio di barra di stato, barra di navigazione e tastiera.
+        final FrameLayout contenitore = new FrameLayout(this);
+        contenitore.setBackgroundColor(getResources().getColor(R.color.barre, getTheme()));
+        contenitore.addView(web, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        setContentView(contenitore);
+        if (Build.VERSION.SDK_INT >= 30) {
+            contenitore.setOnApplyWindowInsetsListener((View v, WindowInsets ins) -> {
+                android.graphics.Insets b = ins.getInsets(
+                        WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+                v.setPadding(b.left, b.top, b.right, b.bottom);
+                return WindowInsets.CONSUMED;
+            });
+        }
 
         final WebViewAssetLoader loader = new WebViewAssetLoader.Builder()
                 .setDomain(HOST)
@@ -93,6 +110,16 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
+
+        // Tasto/gesto Indietro: da Android 16 onBackPressed non viene piu chiamato
+        if (Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                    android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT,
+                    () -> {
+                        if (web != null && web.canGoBack()) web.goBack();
+                        else finish();
+                    });
+        }
 
         if (stato != null) web.restoreState(stato);
         else web.loadUrl(START);
@@ -157,6 +184,12 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void apriLink(String url) {
             runOnUiThread(() -> apriEsterno(Uri.parse(url)));
+        }
+
+        /** "github" (si aggiorna da GitHub) oppure "play" (aggiornata dal Play Store). */
+        @JavascriptInterface
+        public String canale() {
+            return BuildConfig.CANALE;
         }
 
         @JavascriptInterface
