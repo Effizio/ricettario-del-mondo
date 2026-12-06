@@ -4,7 +4,7 @@ name: Compila APK Android
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, develop/preparazione-play ]
     paths:
       - 'app/**'
       - 'android/**'
@@ -60,6 +60,7 @@ jobs:
           cp android/app/build/outputs/bundle/playRelease/app-play-release.aab "Ricettario-del-Mondo-PlayStore-${{ github.run_number }}.aab"
 
       - name: Pubblica la nuova versione
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
@@ -72,3 +73,11 @@ jobs:
             Ricettario-del-Mondo-${{ github.run_number }}.apk
             Ricettario-del-Mondo-PlayStore-${{ github.run_number }}.aab
           make_latest: true
+
+      - name: Conserva il bundle Play come artefatto
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ricettario-play-aab
+          path: Ricettario-del-Mondo-PlayStore-${{ github.run_number }}.aab
+          if-no-files-found: error
